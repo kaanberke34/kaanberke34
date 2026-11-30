@@ -37,7 +37,7 @@
 ### 📊 Activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=kaanberke34&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=kaanberke34&theme=tokyonight&hide_border=true&mode=weekly&locale=en" alt="GitHub Streak" />
 </p>
 
 ---
