@@ -29,9 +29,7 @@
 ### 🧰 Tech stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,vue,ts,js,html,css,bootstrap,materialui&perline=9" alt="Frontend" /><br>
-  <img src="https://skillicons.dev/icons?i=nodejs,php,java,python,postgres,mysql,mongodb&perline=9" alt="Backend & Data" /><br>
-  <img src="https://skillicons.dev/icons?i=flutter,dart,wordpress,aws,docker,git,figma&perline=9" alt="Mobile, CMS & DevOps" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vue,ts,js,html,css,bootstrap,materialui,nodejs,php,java,python,postgres,mysql,mongodb,flutter,dart,wordpress,aws,docker,git,figma,vite&perline=8" alt="Tech stack" />
 </p>
 
 **Also:** technical SEO & structured data · React Native · WooCommerce / OpenCart · headless WordPress · analytics
