@@ -24,16 +24,7 @@
 - 🌐 **Freelance @ [biartibieksi.com](https://www.biartibieksi.com/)** — websites and admin panels for SMEs, restaurants, tourism and e-commerce *(2020–present)*
 - 🎓 **M.Sc. Software Engineering** @ Vilnius University · B.Sc. Computer Engineering @ Düzce University
 
-> Most of my day-to-day work lives in private client/company repositories — the live projects below show what it turns into.
-
-### 🚀 Featured work
-
-| Project | What it is | Stack | |
-|---|---|---|---|
-| 🚐 **Taksim VIP Transfer** | Booking system for tourist transfers — instant quotes, routes and reservations | `React` `PHP` | [Live →](https://taksimviptransfer.com/) |
-| 🍺 **Only Pub** | Digital QR menu with category management and admin panel | `PHP` `JavaScript` | [Live →](https://onlypub.com.tr/) |
-| 👁️ **MonitEye** | Corporate site for an AI & computer-vision company — positioning, services, technical content | `WordPress` `SEO` | [Live →](https://www.moniteye.com/) |
-| ➕ **Bi Artı Bi Eksi** | My freelance brand — services, references and lead-generation flow | `PHP` `Bootstrap` `SEO` | [Live →](https://www.biartibieksi.com/) · [Code](https://github.com/kaanberke34/biartibieksi) |
+> Most of my day-to-day work lives in private client/company repositories — see live projects on [my portfolio](https://kaanberkeyilmaz.com).
 
 ### 🧰 Tech stack
 
