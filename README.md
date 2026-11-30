@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Kaan Berke Yılmaz 👋</h1>
 <p align="center">
-  <b>Digital Lead & Software Engineer</b> · Istanbul<br>
+  <b>Software Lead & Software Engineer</b> · Istanbul<br>
   I design and build SEO-focused web products, dashboards and mobile apps — from strategy to launch.
 </p>
 
@@ -19,8 +19,8 @@
 
 ### 💼 What I do now
 
-- 🧠 **Digital Lead @ [MonitEye](https://www.moniteye.com/)** — roadmap, technical strategy and web experience for AI & computer-vision products *(2025–present)*
-- 🛠️ **Digital Engineer @ Mave Digital** — corporate websites, dashboards and brand products with React, Vue, PHP and WordPress *(2022–present)*
+- 🧠 **Software Lead @ [MonitEye](https://www.moniteye.com/)** — roadmap, technical strategy and web experience for AI & computer-vision products *(2025–present)*
+- 🛠️ **Software Engineer @ Mave Digital** — corporate websites, dashboards and brand products with React, Vue, PHP and WordPress *(2022–present)*
 - 🌐 **Freelance @ [biartibieksi.com](https://www.biartibieksi.com/)** — websites and admin panels for SMEs, restaurants, tourism and e-commerce *(2020–present)*
 - 🎓 **M.Sc. Software Engineering** @ Vilnius University · B.Sc. Computer Engineering @ Düzce University
 
