@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <b>35+</b> digital projects delivered &nbsp;·&nbsp; building for the web since <b>2020</b> &nbsp;·&nbsp; <b>1,400+</b> contributions in the last year
+  <b>35+</b> digital projects delivered &nbsp;·&nbsp; building for the web since <b>2015</b> &nbsp;·&nbsp; <b>1,400+</b> contributions in the last year
 </p>
 
 ---
