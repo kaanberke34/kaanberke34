@@ -20,6 +20,7 @@
 ### 💼 What I do now
 
 - 🧠 **Software Lead @ [MonitEye](https://www.moniteye.com/)** — roadmap, technical strategy and web experience for AI & computer-vision products *(2025–present)*
+- 🧩 **Software Lead & Senior Full Stack Developer @ [Bikodla](https://bikodla.com/)** — web, mobile & AI products; 47 projects, 1.5M+ downloads across the team's apps
 - 🛠️ **Software Engineer @ [Mave Digital](https://mave.com.tr/)** — corporate websites, dashboards and brand products with React, Vue, PHP and WordPress *(2022–present)*
 - 🌐 **Freelance @ [biartibieksi.com](https://www.biartibieksi.com/)** — websites and admin panels for SMEs, restaurants, tourism and e-commerce *(2020–present)*
 - 🎓 **M.Sc. Software Engineering** @ Vilnius University · B.Sc. Computer Engineering @ Düzce University
@@ -29,10 +30,10 @@
 ### 🧰 Tech stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,vue,ts,js,html,css,bootstrap,materialui,nodejs,php,java,python,postgres,mysql,mongodb,flutter,dart,wordpress,aws,docker,git,figma,vite&perline=8" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vue,ts,js,tailwind,html,css,bootstrap,materialui,vite,nodejs,express,php,java,python,go,dotnet,graphql,postgres,mysql,mongodb,firebase,flutter,dart,swift,wordpress,shopify,aws,gcp,docker,git&perline=8" alt="Tech stack" />
 </p>
 
-**Also:** technical SEO & structured data · React Native · WooCommerce / OpenCart · headless WordPress · analytics
+**Also:** technical SEO & structured data · RAG / LLM integrations · REST & WebSocket APIs · Shopify Storefront API · Android TV · WooCommerce / OpenCart · headless WordPress · analytics
 
 ### 📊 Activity
 
