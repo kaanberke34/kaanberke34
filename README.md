@@ -1,55 +1,56 @@
-<h1 align="center">Merhaba, ben Kaan Berke Yılmaz 👋</h1>
+<h1 align="center">Hi, I'm Kaan Berke Yılmaz 👋</h1>
 <p align="center">
-  <b>Full-stack & mobil geliştirici</b> · React / Next.js · Flutter · Node.js · SQL<br>
-  Fikirleri hızlı, ölçeklenebilir ve SEO dostu ürünlere dönüştürüyorum.
+  <b>Digital Lead & Software Engineer</b> · Istanbul<br>
+  I design and build SEO-focused web products, dashboards and mobile apps — from strategy to launch.
 </p>
 
 <p align="center">
-  <a href="https://kaanberkeyilmaz.com"><img src="https://img.shields.io/badge/Website-kaanberkeyilmaz.com-000?style=flat-square&logo=google-chrome&logoColor=white" alt="Website" /></a>
-  <!-- TODO: gerçek LinkedIn kullanıcı adını yaz -->
-  <a href="https://linkedin.com/in/LINKEDIN-KULLANICI-ADI"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <!-- TODO: herkese açık kullanmak istediğin e-posta adresini yaz -->
-  <a href="mailto:EPOSTA@ADRESIN.com"><img src="https://img.shields.io/badge/E--posta-D14836?style=flat-square&logo=gmail&logoColor=white" alt="E-posta" /></a>
+  <a href="https://kaanberkeyilmaz.com"><img src="https://img.shields.io/badge/Portfolio-kaanberkeyilmaz.com-000?style=flat-square&logo=google-chrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/kaanberkeyilmaz/"><img src="https://img.shields.io/badge/LinkedIn-kaanberkeyilmaz-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:berkeyilmaz34@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_me-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://bionluk.com/berkeyilmazx"><img src="https://img.shields.io/badge/Freelance-Bionluk-1DBF73?style=flat-square" alt="Bionluk" /></a>
+</p>
+
+<p align="center">
+  <b>35+</b> digital projects delivered &nbsp;·&nbsp; building for the web since <b>2020</b> &nbsp;·&nbsp; <b>1,400+</b> contributions in the last year
 </p>
 
 ---
 
-### 🚀 Şu an
+### 💼 What I do now
 
-- 🛠️ **[Proje / şirket adı]** üzerinde çalışıyorum — tek cümleyle ne yaptığını yaz.
-- 🌐 Kişisel platformum: **[kaanberkeyilmaz.com](https://kaanberkeyilmaz.com)** ([kaynak kodu](https://github.com/kaanberke34/biartibieksi))
-- 📚 Öğreniyorum: _ör. Next.js App Router, Docker ile deployment_
-- 🤝 Açığım: freelance web/mobil projeler, staj/iş fırsatları
+- 🧠 **Digital Lead @ [MonitEye](https://www.moniteye.com/)** — roadmap, technical strategy and web experience for AI & computer-vision products *(2025–present)*
+- 🛠️ **Digital Engineer @ Mave Digital** — corporate websites, dashboards and brand products with React, Vue, PHP and WordPress *(2022–present)*
+- 🌐 **Freelance @ [biartibieksi.com](https://www.biartibieksi.com/)** — websites and admin panels for SMEs, restaurants, tourism and e-commerce *(2020–present)*
+- 🎓 **M.Sc. Software Engineering** @ Vilnius University · B.Sc. Computer Engineering @ Düzce University
 
-### 🧰 Kullandığım teknolojiler
+> Most of my day-to-day work lives in private client/company repositories — the live projects below show what it turns into.
+
+### 🚀 Featured work
+
+| Project | What it is | Stack | |
+|---|---|---|---|
+| 🚐 **Taksim VIP Transfer** | Booking system for tourist transfers — instant quotes, routes and reservations | `React` `PHP` | [Live →](https://taksimviptransfer.com/) |
+| 🍺 **Only Pub** | Digital QR menu with category management and admin panel | `PHP` `JavaScript` | [Live →](https://onlypub.com.tr/) |
+| 👁️ **MonitEye** | Corporate site for an AI & computer-vision company — positioning, services, technical content | `WordPress` `SEO` | [Live →](https://www.moniteye.com/) |
+| ➕ **Bi Artı Bi Eksi** | My freelance brand — services, references and lead-generation flow | `PHP` `Bootstrap` `SEO` | [Live →](https://www.biartibieksi.com/) · [Code](https://github.com/kaanberke34/biartibieksi) |
+
+### 🧰 Tech stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,vue,vite,ts,js,html,css,tailwind&perline=9" alt="Frontend" /><br>
-  <img src="https://skillicons.dev/icons?i=flutter,dart,nodejs,php,java,cpp&perline=9" alt="Mobile & Backend" /><br>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,docker,git,wordpress,figma&perline=9" alt="DB & Tools" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vue,ts,js,html,css,bootstrap,materialui&perline=9" alt="Frontend" /><br>
+  <img src="https://skillicons.dev/icons?i=nodejs,php,java,python,postgres,mysql,mongodb&perline=9" alt="Backend & Data" /><br>
+  <img src="https://skillicons.dev/icons?i=flutter,dart,wordpress,aws,docker,git,figma&perline=9" alt="Mobile, CMS & DevOps" />
 </p>
 
-> Ayrıca: UI/UX tasarımı, teknik SEO, Shopify mağaza kurulumu.
+**Also:** technical SEO & structured data · React Native · WooCommerce / OpenCart · headless WordPress · analytics
 
-### 🏆 Öne çıkan projeler
+### 📊 Activity
 
-| Proje | Ne yapıyor? | Teknolojiler |
-|-------|-------------|--------------|
-| 🌐 [**kaanberkeyilmaz.com**](https://github.com/kaanberke34/biartibieksi) | Kişisel web sitem ve dijital platformum. [Canlı →](https://kaanberkeyilmaz.com) | `Next.js` `SEO` |
-| ☁️ [**Bulut Bilişim Projesi**](https://github.com/kaanberke34/bulut-bilisim-proje) | _Somut yaz: ör. "X'i Docker ile AWS'ye deploy eden ... uygulaması"_ | `JavaScript` `Docker` |
-| 💾 [**SQL Final Projesi**](https://github.com/kaanberke34/sqlFinalProject) | _Somut yaz: ör. "Kütüphane yönetimi için 12 tablolu normalize şema, stored procedure ve trigger'lar"_ | `T-SQL` |
-| 🎓 [**C++ OOP Projesi**](https://github.com/kaanberke34/cppSchoolProject) | _Somut yaz: ne simüle ediyor / hangi problemi çözüyor?_ | `C++` |
-
-### 📊 GitHub istatistikleri
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kaanberke34&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaanberke34&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
-</p>
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=kaanberke34&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
 
-<p align="center"><i>Bir fikrin mi var? Birlikte geliştirelim — <a href="https://kaanberkeyilmaz.com">kaanberkeyilmaz.com</a></i></p>
+<p align="center"><i>Need an SEO-focused website, a dashboard or an MVP? → <a href="https://kaanberkeyilmaz.com">kaanberkeyilmaz.com</a></i></p>
