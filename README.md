@@ -20,7 +20,6 @@
 ### 💼 What I do now
 
 - 🧠 **Software Lead @ [MonitEye](https://www.moniteye.com/)** — roadmap, technical strategy and web experience for AI & computer-vision products *(2025–present)*
-- 🧩 **Software Lead & Senior Full Stack Developer @ [Bikodla](https://bikodla.com/)** — web, mobile & AI products; 47 projects, 1.5M+ downloads across the team's apps
 - 🛠️ **Software Engineer @ [Mave Digital](https://mave.com.tr/)** — corporate websites, dashboards and brand products with React, Vue, PHP and WordPress *(2022–present)*
 - 🌐 **Freelance @ [biartibieksi.com](https://www.biartibieksi.com/)** — websites and admin panels for SMEs, restaurants, tourism and e-commerce *(2020–present)*
 - 🎓 **M.Sc. Software Engineering** @ Vilnius University · B.Sc. Computer Engineering @ Düzce University
